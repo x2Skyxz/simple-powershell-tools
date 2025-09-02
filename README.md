@@ -5,10 +5,12 @@ so I made this Powershell script to put it on my flash drive and then when I ins
 
 # How to get the tools? 
 
-1. By Using Powershell (May require internet for fetching code from GitHub) 
+1. By Using Powershell (May require internet for fetching code from GitHub)
+
   -> irm "https://raw.githubusercontent.com/x2skyxz_" | iex
 
-2. By Download the Script to Flash drive (No internet required)
+3. By Download the Script to Flash drive (No internet required)
+
   -> Right Click in file name "PowerShellTools.ps1" and just click on "open"
 
 # Usage
